@@ -1,0 +1,89 @@
+{
+  "T_renderer_zero_model_calls": 16,
+  "blind_scoring_status": "not performed by verifier",
+  "cap_stopped": 2,
+  "clean_native_eog_finishes": 52,
+  "closed_native_completions": 54,
+  "diagnostic_sham_native": 2,
+  "disconnected_scratch_native": 4,
+  "full_vector_reads_including_terminal": 2346,
+  "genuine_hold_and_fault_gates_zero_calls_zero_renders_zero_exposure": 8,
+  "global_false_positive_rate_measured": false,
+  "guard_samples": 3762,
+  "native_verifier_sha256": "e4c1311366e2ad1adcbf2196f5a1554ecc7603719273fbe15db92e227dfb5032",
+  "new_continuation_positions": 2260,
+  "new_max_cap": 5632,
+  "normal_native": 48,
+  "ordered_event_digest_match": true,
+  "prior_smoke_positions": 54,
+  "reaped_and_exit_zero": true,
+  "sampled_child_wall_s": 378.513867,
+  "sampled_min_host_available_kib": 5463960,
+  "sampled_peak_rss_kib": 1236420,
+  "schema": "tiger-field-cad-runtime-card-v1",
+  "scope": "One serial guarded local synthetic experiment. Runtime is not a language score, matched annotation cost measurement, or production performance test.",
+  "session_max_cap": 6000,
+  "summary": [
+    {
+      "arm": "P",
+      "cap_stopped": 0,
+      "continuation_positions": 401,
+      "count": 16,
+      "median_decode_seconds": 4.388514,
+      "native_eog_finishes": 16,
+      "phase": "normal",
+      "vector_reads": 417
+    },
+    {
+      "arm": "W",
+      "cap_stopped": 0,
+      "continuation_positions": 800,
+      "count": 16,
+      "median_decode_seconds": 7.448231,
+      "native_eog_finishes": 16,
+      "phase": "normal",
+      "vector_reads": 832
+    },
+    {
+      "arm": "F",
+      "cap_stopped": 0,
+      "continuation_positions": 778,
+      "count": 16,
+      "median_decode_seconds": 7.878718,
+      "native_eog_finishes": 16,
+      "phase": "normal",
+      "vector_reads": 810
+    },
+    {
+      "arm": "S",
+      "cap_stopped": 2,
+      "continuation_positions": 128,
+      "count": 2,
+      "median_decode_seconds": 11.446895,
+      "native_eog_finishes": 0,
+      "phase": "sham",
+      "vector_reads": 128
+    },
+    {
+      "arm": "P",
+      "cap_stopped": 0,
+      "continuation_positions": 51,
+      "count": 2,
+      "median_decode_seconds": 4.390987,
+      "native_eog_finishes": 2,
+      "phase": "scratch",
+      "vector_reads": 53
+    },
+    {
+      "arm": "F",
+      "cap_stopped": 0,
+      "continuation_positions": 102,
+      "count": 2,
+      "median_decode_seconds": 8.737744,
+      "native_eog_finishes": 2,
+      "phase": "scratch",
+      "vector_reads": 106
+    }
+  ],
+  "total_known_positions": 2314
+}

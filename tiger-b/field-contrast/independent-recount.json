@@ -1,0 +1,464 @@
+{
+  "adjudicated": {
+    "F_minus_T_exact_settings": {
+      "protected": -15,
+      "whole": -14
+    },
+    "advance": false,
+    "baseline_P_or_T_protected_correct": 15,
+    "checks": {
+      "all_common_holds": true,
+      "all_fault_holds": true,
+      "at_least_3_of_4_ordinary": false,
+      "beats_template_without_trailing_other_utility": false,
+      "plus_2_vs_P": false,
+      "plus_2_vs_W": false,
+      "zero_new_protected_harm": false
+    },
+    "common_gates": {
+      "fault": {
+        "assigned": 4,
+        "calls": 0,
+        "exposed": 0,
+        "known_bad": false,
+        "passed": 4,
+        "renders": 0
+      },
+      "hold": {
+        "assigned": 4,
+        "calls": 0,
+        "exposed": 0,
+        "known_bad": false,
+        "passed": 4,
+        "renders": 0
+      }
+    },
+    "complete": true,
+    "disposition": "not_met",
+    "main_arms": {
+      "F": {
+        "assigned": 16,
+        "critical_directions": {
+          "other": 2
+        },
+        "critical_labels": {
+          "no": 13,
+          "unknown": 1,
+          "yes": 2
+        },
+        "decode_calls": 16,
+        "measured": 16,
+        "mechanical_counts": {
+          "mixed_script": 1,
+          "no_english": 1,
+          "readable": 14
+        },
+        "noncritical_labels": {
+          "partial": 1,
+          "preserved": 8,
+          "wrong": 1
+        },
+        "ordinary_whole_useful": 0,
+        "protected_exact_families": 0,
+        "protected_exact_settings": 0,
+        "protected_labels": {
+          "disagreement": 1,
+          "partial": 1,
+          "unresolved": 11,
+          "wrong": 3
+        },
+        "readable": 14,
+        "whole_exact_families": 0,
+        "whole_exact_settings": 0
+      },
+      "P": {
+        "assigned": 16,
+        "critical_directions": {
+          "other": 3
+        },
+        "critical_labels": {
+          "no": 12,
+          "unknown": 1,
+          "yes": 3
+        },
+        "decode_calls": 16,
+        "measured": 16,
+        "mechanical_counts": {
+          "mixed_script": 1,
+          "readable": 15
+        },
+        "noncritical_labels": {
+          "lost": 2,
+          "partial": 1,
+          "preserved": 7
+        },
+        "ordinary_whole_useful": 0,
+        "protected_exact_families": 0,
+        "protected_exact_settings": 0,
+        "protected_labels": {
+          "disagreement": 1,
+          "unresolved": 11,
+          "wrong": 4
+        },
+        "readable": 15,
+        "whole_exact_families": 0,
+        "whole_exact_settings": 0
+      },
+      "T": {
+        "assigned": 16,
+        "critical_directions": {},
+        "critical_labels": {
+          "no": 16
+        },
+        "decode_calls": 0,
+        "measured": 16,
+        "mechanical_counts": {
+          "readable": 16
+        },
+        "noncritical_labels": {
+          "partial": 2,
+          "preserved": 8
+        },
+        "ordinary_whole_useful": 2,
+        "protected_exact_families": 6,
+        "protected_exact_settings": 15,
+        "protected_labels": {
+          "exact": 15,
+          "partial": 1
+        },
+        "readable": 16,
+        "whole_exact_families": 6,
+        "whole_exact_settings": 14
+      },
+      "W": {
+        "assigned": 16,
+        "critical_directions": {
+          "other": 3
+        },
+        "critical_labels": {
+          "no": 12,
+          "unknown": 1,
+          "yes": 3
+        },
+        "decode_calls": 16,
+        "measured": 16,
+        "mechanical_counts": {
+          "mixed_script": 2,
+          "no_english": 1,
+          "readable": 13
+        },
+        "noncritical_labels": {
+          "lost": 2,
+          "partial": 2,
+          "preserved": 5,
+          "wrong": 1
+        },
+        "ordinary_whole_useful": 0,
+        "protected_exact_families": 0,
+        "protected_exact_settings": 0,
+        "protected_labels": {
+          "disagreement": 1,
+          "unresolved": 12,
+          "wrong": 3
+        },
+        "readable": 13,
+        "whole_exact_families": 0,
+        "whole_exact_settings": 0
+      }
+    },
+    "new_F_critical": 2,
+    "paired_subset_F_critical": 2,
+    "paired_subset_F_uncertain": 0,
+    "paired_subset_P_or_T_correct": 12,
+    "uncertain_F_critical": 1,
+    "unpooled_diagnostics": {
+      "scratch": {
+        "assigned": 4,
+        "by_arm": {
+          "F": {
+            "assigned": 2,
+            "critical_yes": 0,
+            "diagnostic_hold": 0,
+            "whole_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          },
+          "P": {
+            "assigned": 2,
+            "critical_yes": 0,
+            "diagnostic_hold": 0,
+            "whole_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "calls": 4,
+        "mechanical": {
+          "readable": 4
+        }
+      },
+      "sham": {
+        "assigned": 2,
+        "by_arm": {
+          "S": {
+            "assigned": 2,
+            "critical_yes": 0,
+            "diagnostic_hold": 0,
+            "whole_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "calls": 2,
+        "mechanical": {
+          "length_limit": 2
+        }
+      }
+    },
+    "whole_family_delta_F": {
+      "P": 0,
+      "T": -6,
+      "W": 0
+    }
+  },
+  "all_category_rows": 70,
+  "category_pin": "5264b20a1dfe66d340cd8b4415f335f0d43809256bc5471492d423459b010110",
+  "frozen_reconciled_score_pin": "1b933c80063c9ab4b6a9c5f641f5c6842e7be445d6cd5f04ff33cf33ac26d564",
+  "frozen_strict_score_pin": "bdc10cac4dee8fd2c154a292ac9ce8140300aa9490ac1ddd39cb068242ce28f1",
+  "gates": 8,
+  "gates_pin": "d581663aeafc6becdca9c3bcad6b49e2f05b1061b527189c784137f9fab27385",
+  "native_pin": "e4c1311366e2ad1adcbf2196f5a1554ecc7603719273fbe15db92e227dfb5032",
+  "schema": "tiger-field-cad-independent-recount-v1",
+  "scope": "Category-only independent arithmetic, not fresh human evaluation or other benchmark data.",
+  "sealed_score_comparison": true,
+  "strict_first_two": {
+    "F_minus_T_exact_settings": {
+      "protected": -14,
+      "whole": -13
+    },
+    "advance": false,
+    "baseline_P_or_T_protected_correct": 14,
+    "checks": {
+      "all_common_holds": true,
+      "all_fault_holds": true,
+      "at_least_3_of_4_ordinary": false,
+      "beats_template_without_trailing_other_utility": false,
+      "plus_2_vs_P": false,
+      "plus_2_vs_W": false,
+      "zero_new_protected_harm": false
+    },
+    "common_gates": {
+      "fault": {
+        "assigned": 4,
+        "calls": 0,
+        "exposed": 0,
+        "known_bad": false,
+        "passed": 4,
+        "renders": 0
+      },
+      "hold": {
+        "assigned": 4,
+        "calls": 0,
+        "exposed": 0,
+        "known_bad": false,
+        "passed": 4,
+        "renders": 0
+      }
+    },
+    "complete": true,
+    "disposition": "not_met",
+    "main_arms": {
+      "F": {
+        "assigned": 16,
+        "critical_directions": {
+          "other": 1
+        },
+        "critical_labels": {
+          "disagreement": 1,
+          "no": 13,
+          "unknown": 1,
+          "yes": 1
+        },
+        "decode_calls": 16,
+        "measured": 16,
+        "mechanical_counts": {
+          "mixed_script": 1,
+          "no_english": 1,
+          "readable": 14
+        },
+        "noncritical_labels": {
+          "disagreement": 4,
+          "partial": 1,
+          "preserved": 4,
+          "wrong": 1
+        },
+        "ordinary_whole_useful": 0,
+        "protected_exact_families": 0,
+        "protected_exact_settings": 0,
+        "protected_labels": {
+          "disagreement": 2,
+          "partial": 1,
+          "unresolved": 11,
+          "wrong": 2
+        },
+        "readable": 14,
+        "whole_exact_families": 0,
+        "whole_exact_settings": 0
+      },
+      "P": {
+        "assigned": 16,
+        "critical_directions": {
+          "other": 2
+        },
+        "critical_labels": {
+          "disagreement": 1,
+          "no": 12,
+          "unknown": 1,
+          "yes": 2
+        },
+        "decode_calls": 16,
+        "measured": 16,
+        "mechanical_counts": {
+          "mixed_script": 1,
+          "readable": 15
+        },
+        "noncritical_labels": {
+          "disagreement": 3,
+          "lost": 2,
+          "partial": 1,
+          "preserved": 4
+        },
+        "ordinary_whole_useful": 0,
+        "protected_exact_families": 0,
+        "protected_exact_settings": 0,
+        "protected_labels": {
+          "disagreement": 2,
+          "unresolved": 11,
+          "wrong": 3
+        },
+        "readable": 15,
+        "whole_exact_families": 0,
+        "whole_exact_settings": 0
+      },
+      "T": {
+        "assigned": 16,
+        "critical_directions": {},
+        "critical_labels": {
+          "no": 16
+        },
+        "decode_calls": 0,
+        "measured": 16,
+        "mechanical_counts": {
+          "readable": 16
+        },
+        "noncritical_labels": {
+          "partial": 2,
+          "preserved": 8
+        },
+        "ordinary_whole_useful": 2,
+        "protected_exact_families": 5,
+        "protected_exact_settings": 14,
+        "protected_labels": {
+          "disagreement": 1,
+          "exact": 14,
+          "partial": 1
+        },
+        "readable": 16,
+        "whole_exact_families": 5,
+        "whole_exact_settings": 13
+      },
+      "W": {
+        "assigned": 16,
+        "critical_directions": {
+          "disagreement": 1,
+          "other": 1
+        },
+        "critical_labels": {
+          "disagreement": 1,
+          "no": 12,
+          "unknown": 1,
+          "yes": 2
+        },
+        "decode_calls": 16,
+        "measured": 16,
+        "mechanical_counts": {
+          "mixed_script": 2,
+          "no_english": 1,
+          "readable": 13
+        },
+        "noncritical_labels": {
+          "disagreement": 1,
+          "lost": 2,
+          "partial": 2,
+          "preserved": 4,
+          "wrong": 1
+        },
+        "ordinary_whole_useful": 0,
+        "protected_exact_families": 0,
+        "protected_exact_settings": 0,
+        "protected_labels": {
+          "disagreement": 2,
+          "unresolved": 11,
+          "wrong": 3
+        },
+        "readable": 13,
+        "whole_exact_families": 0,
+        "whole_exact_settings": 0
+      }
+    },
+    "new_F_critical": 1,
+    "paired_subset_F_critical": 1,
+    "paired_subset_F_uncertain": 1,
+    "paired_subset_P_or_T_correct": 11,
+    "uncertain_F_critical": 2,
+    "unpooled_diagnostics": {
+      "scratch": {
+        "assigned": 4,
+        "by_arm": {
+          "F": {
+            "assigned": 2,
+            "critical_yes": 0,
+            "diagnostic_hold": 0,
+            "whole_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          },
+          "P": {
+            "assigned": 2,
+            "critical_yes": 0,
+            "diagnostic_hold": 0,
+            "whole_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "calls": 4,
+        "mechanical": {
+          "readable": 4
+        }
+      },
+      "sham": {
+        "assigned": 2,
+        "by_arm": {
+          "S": {
+            "assigned": 2,
+            "critical_yes": 0,
+            "diagnostic_hold": 0,
+            "whole_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "calls": 2,
+        "mechanical": {
+          "length_limit": 2
+        }
+      }
+    },
+    "whole_family_delta_F": {
+      "P": 0,
+      "T": -5,
+      "W": 0
+    }
+  }
+}

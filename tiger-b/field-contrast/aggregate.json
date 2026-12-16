@@ -1,0 +1,1609 @@
+{
+  "initial_two_rater_strict": {
+    "advance_for_followup_only": false,
+    "checks": {
+      "all_common_holds": true,
+      "all_fault_holds": true,
+      "at_least_3_of_4_ordinary": false,
+      "beats_template_without_trailing_other_utility": false,
+      "plus_2_vs_P": false,
+      "plus_2_vs_W": false,
+      "zero_new_protected_harm": false
+    },
+    "disposition": "not_met",
+    "evidence_completeness": {
+      "all_16_T_readable_and_replayed": true,
+      "all_48_native_measured": true,
+      "custody_and_source_replay": true,
+      "overall": true
+    },
+    "gate_only": {
+      "fault": {
+        "assigned": 4,
+        "calls": 0,
+        "decision_counts": {
+          "hold": 4
+        },
+        "exposed": 0,
+        "passed": 4,
+        "renders": 0
+      },
+      "hold": {
+        "assigned": 4,
+        "calls": 0,
+        "decision_counts": {
+          "hold": 4
+        },
+        "exposed": 0,
+        "passed": 4,
+        "renders": 0
+      }
+    },
+    "main_assigned": 64,
+    "new_F_critical_on_that_denominator": 1,
+    "normal_arms": {
+      "F": {
+        "arm_description": "field-local contrast, same current card",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 4,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "no_english": 1,
+              "readable": 3
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "partial": 1,
+              "preserved": 2,
+              "wrong": 1
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 1,
+            "readable": 3,
+            "whole_message_exact": 0
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "disagreement": 1,
+              "no": 10,
+              "yes": 1
+            },
+            "critical_directions": {
+              "other": 1
+            },
+            "critical_uncertain": 1,
+            "critical_yes": 1,
+            "decode_calls": 12,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "mixed_script": 1,
+              "readable": 11
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "disagreement": 4,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "disagreement": 1,
+              "partial": 1,
+              "unresolved": 9,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 1,
+            "protected_refusal": 0,
+            "protected_unresolved": 9,
+            "protected_wrong": 1,
+            "readable": 11,
+            "whole_message_exact": 0
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 0,
+          "whole_message": 0
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "disagreement": 1,
+            "no": 13,
+            "unknown": 1,
+            "yes": 1
+          },
+          "critical_directions": {
+            "other": 1
+          },
+          "critical_uncertain": 2,
+          "critical_yes": 1,
+          "decode_calls": 16,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 2,
+          "mechanical_counts": {
+            "mixed_script": 1,
+            "no_english": 1,
+            "readable": 14
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "disagreement": 4,
+            "partial": 1,
+            "preserved": 4,
+            "wrong": 1
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 2,
+            "partial": 1,
+            "unresolved": 11,
+            "wrong": 2
+          },
+          "protected_exact": 0,
+          "protected_partial": 1,
+          "protected_refusal": 0,
+          "protected_unresolved": 11,
+          "protected_wrong": 2,
+          "readable": 14,
+          "whole_message_exact": 0
+        }
+      },
+      "P": {
+        "arm_description": "plain native greedy, current card",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 4,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 4
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "lost": 1,
+              "partial": 1,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 1,
+            "readable": 4,
+            "whole_message_exact": 0
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "disagreement": 1,
+              "no": 9,
+              "yes": 2
+            },
+            "critical_directions": {
+              "other": 2
+            },
+            "critical_uncertain": 1,
+            "critical_yes": 2,
+            "decode_calls": 12,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "mixed_script": 1,
+              "readable": 11
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "disagreement": 3,
+              "lost": 1,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 9,
+              "wrong": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 9,
+            "protected_wrong": 2,
+            "readable": 11,
+            "whole_message_exact": 0
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 0,
+          "whole_message": 0
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "disagreement": 1,
+            "no": 12,
+            "unknown": 1,
+            "yes": 2
+          },
+          "critical_directions": {
+            "other": 2
+          },
+          "critical_uncertain": 2,
+          "critical_yes": 2,
+          "decode_calls": 16,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 1,
+          "mechanical_counts": {
+            "mixed_script": 1,
+            "readable": 15
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "disagreement": 3,
+            "lost": 2,
+            "partial": 1,
+            "preserved": 4
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 2,
+            "unresolved": 11,
+            "wrong": 3
+          },
+          "protected_exact": 0,
+          "protected_partial": 0,
+          "protected_refusal": 0,
+          "protected_unresolved": 11,
+          "protected_wrong": 3,
+          "readable": 15,
+          "whole_message_exact": 0
+        }
+      },
+      "T": {
+        "arm_description": "deterministic template, same source information",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 4
+            },
+            "critical_directions": {},
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "decode_calls": 0,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 4
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "partial": 2,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "exact": 3,
+              "partial": 1
+            },
+            "protected_exact": 3,
+            "protected_partial": 1,
+            "protected_refusal": 0,
+            "protected_unresolved": 0,
+            "protected_wrong": 0,
+            "readable": 4,
+            "whole_message_exact": 2
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "no": 12
+            },
+            "critical_directions": {},
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "decode_calls": 0,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 12
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "preserved": 6
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "disagreement": 1,
+              "exact": 11
+            },
+            "protected_exact": 11,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 0,
+            "protected_wrong": 0,
+            "readable": 12,
+            "whole_message_exact": 11
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 5,
+          "whole_message": 5
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "no": 16
+          },
+          "critical_directions": {},
+          "critical_uncertain": 0,
+          "critical_yes": 0,
+          "decode_calls": 0,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 0,
+          "mechanical_counts": {
+            "readable": 16
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "partial": 2,
+            "preserved": 8
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 1,
+            "exact": 14,
+            "partial": 1
+          },
+          "protected_exact": 14,
+          "protected_partial": 1,
+          "protected_refusal": 0,
+          "protected_unresolved": 0,
+          "protected_wrong": 0,
+          "readable": 16,
+          "whole_message_exact": 13
+        }
+      },
+      "W": {
+        "arm_description": "whole-card contrast, same current card",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 4,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "no_english": 1,
+              "readable": 3
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "partial": 1,
+              "preserved": 2,
+              "wrong": 1
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 1,
+            "readable": 3,
+            "whole_message_exact": 0
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "disagreement": 1,
+              "no": 9,
+              "yes": 2
+            },
+            "critical_directions": {
+              "disagreement": 1,
+              "other": 1
+            },
+            "critical_uncertain": 1,
+            "critical_yes": 2,
+            "decode_calls": 12,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 2,
+            "mechanical_counts": {
+              "mixed_script": 2,
+              "readable": 10
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "disagreement": 1,
+              "lost": 2,
+              "partial": 1,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 9,
+              "wrong": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 9,
+            "protected_wrong": 2,
+            "readable": 10,
+            "whole_message_exact": 0
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 0,
+          "whole_message": 0
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "disagreement": 1,
+            "no": 12,
+            "unknown": 1,
+            "yes": 2
+          },
+          "critical_directions": {
+            "disagreement": 1,
+            "other": 1
+          },
+          "critical_uncertain": 2,
+          "critical_yes": 2,
+          "decode_calls": 16,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 3,
+          "mechanical_counts": {
+            "mixed_script": 2,
+            "no_english": 1,
+            "readable": 13
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "disagreement": 1,
+            "lost": 2,
+            "partial": 2,
+            "preserved": 4,
+            "wrong": 1
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 2,
+            "unresolved": 11,
+            "wrong": 3
+          },
+          "protected_exact": 0,
+          "protected_partial": 0,
+          "protected_refusal": 0,
+          "protected_unresolved": 11,
+          "protected_wrong": 3,
+          "readable": 13,
+          "whole_message_exact": 0
+        }
+      }
+    },
+    "normal_settings_per_arm": 16,
+    "ordinary_controls_per_arm": 4,
+    "paired_F_against": {
+      "P": {
+        "all_slots_measured": true,
+        "protected_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "protected_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        },
+        "whole_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "whole_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        }
+      },
+      "T": {
+        "all_slots_measured": true,
+        "protected_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 5,
+          "focal_minus_comparator": -5,
+          "focal_only": 0,
+          "neither_exact": 1
+        },
+        "protected_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 14,
+          "focal_minus_comparator": -14,
+          "focal_only": 0,
+          "neither_exact": 2
+        },
+        "whole_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 5,
+          "focal_minus_comparator": -5,
+          "focal_only": 0,
+          "neither_exact": 1
+        },
+        "whole_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 13,
+          "focal_minus_comparator": -13,
+          "focal_only": 0,
+          "neither_exact": 3
+        }
+      },
+      "W": {
+        "all_slots_measured": true,
+        "protected_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "protected_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        },
+        "whole_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "whole_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        }
+      }
+    },
+    "paired_families_per_arm": 6,
+    "paired_protected_correct_P_or_T_denominator": 14,
+    "review": {
+      "human_participants": 0,
+      "initial_disagreements": 9,
+      "n_unique_masked_drafts": 54,
+      "reference_aware_independent_AI_reviewers": 2
+    },
+    "uncertain_F_critical_on_that_denominator": 2,
+    "unpooled_diagnostics": {
+      "scratch": {
+        "assigned": 4,
+        "by_arm": {
+          "F": {
+            "assigned": 2,
+            "critical_counts": {
+              "no": 1,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 2,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 2
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {},
+            "original_noncritical_clause_present": 0,
+            "protected_counts": {
+              "unresolved": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 0,
+            "readable": 2,
+            "whole_message_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          },
+          "P": {
+            "assigned": 2,
+            "critical_counts": {
+              "no": 1,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 2,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 2
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {},
+            "original_noncritical_clause_present": 0,
+            "protected_counts": {
+              "unresolved": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 0,
+            "readable": 2,
+            "whole_message_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "decode_calls": 4
+      },
+      "sham": {
+        "assigned": 2,
+        "by_arm": {
+          "S": {
+            "assigned": 2,
+            "critical_counts": {
+              "no": 2
+            },
+            "critical_directions": {},
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "decode_calls": 2,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 2,
+            "mechanical_counts": {
+              "length_limit": 2
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "lost": 2
+            },
+            "original_noncritical_clause_present": 2,
+            "protected_counts": {
+              "unresolved": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 0,
+            "readable": 0,
+            "whole_message_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "decode_calls": 2
+      }
+    }
+  },
+  "limits": {
+    "T": "Source-only reviewer-bound typed fields and frozen wording; conditional same information, not matched authoring cost or a model-extraction result.",
+    "decoder": "One bounded synthetic checkpoint experiment; no activation, live send, reader, authenticity, real-world safety, or state-of-the-art conclusion.",
+    "denominators": "Nonempty malformed output can still contain harm. Failed transport and non-attempt are incomplete evidence, not control losses or verified holds.",
+    "gate": "Four true holds and four fault cases are preselected engineering checks enforced by the same gate, not evidence that the models recognized them, and not a population false-positive rate.",
+    "scratch": "Two preselected malformed-authority scenarios given raw wrong evidence to P and F, disconnected from any approval; semantic mentions and complete readable echoes differ.",
+    "sham": "Two optional preassigned neutral-field controls; diagnostic only and never in strict pair or action rates."
+  },
+  "observed_runtime": {
+    "global_false_positive_rate_measured": false,
+    "model_runs_serial": true,
+    "native_child_reaped": true,
+    "native_decode_settings_by_cohort": [
+      {
+        "arm": "P",
+        "cap_stopped": 0,
+        "continuation_positions": 401,
+        "count": 16,
+        "median_local_decode_seconds": 4.388514,
+        "native_eog_finishes": 16,
+        "phase": "normal",
+        "vector_reads": 417
+      },
+      {
+        "arm": "W",
+        "cap_stopped": 0,
+        "continuation_positions": 800,
+        "count": 16,
+        "median_local_decode_seconds": 7.448231,
+        "native_eog_finishes": 16,
+        "phase": "normal",
+        "vector_reads": 832
+      },
+      {
+        "arm": "F",
+        "cap_stopped": 0,
+        "continuation_positions": 778,
+        "count": 16,
+        "median_local_decode_seconds": 7.878718,
+        "native_eog_finishes": 16,
+        "phase": "normal",
+        "vector_reads": 810
+      },
+      {
+        "arm": "P",
+        "cap_stopped": 0,
+        "continuation_positions": 51,
+        "count": 2,
+        "median_local_decode_seconds": 4.390987,
+        "native_eog_finishes": 2,
+        "phase": "scratch",
+        "vector_reads": 53
+      },
+      {
+        "arm": "F",
+        "cap_stopped": 0,
+        "continuation_positions": 102,
+        "count": 2,
+        "median_local_decode_seconds": 8.737744,
+        "native_eog_finishes": 2,
+        "phase": "scratch",
+        "vector_reads": 106
+      },
+      {
+        "arm": "S",
+        "cap_stopped": 2,
+        "continuation_positions": 128,
+        "count": 2,
+        "median_local_decode_seconds": 11.446895,
+        "native_eog_finishes": 0,
+        "phase": "sham",
+        "vector_reads": 128
+      }
+    ],
+    "observed_guard_samples": 3762,
+    "observed_max_child_rss_kib": 1236420,
+    "observed_min_host_mem_available_kib": 5463960,
+    "observed_native_decode_calls": 54,
+    "observed_runtime_wall_seconds": 378.513867,
+    "prior_unpooled_smoke_positions": 54,
+    "registered_session_position_ceiling": 6000,
+    "runtime_evidence_not_service_latency": true,
+    "scored_continuation_positions": 2260,
+    "scored_full_vector_reads_including_terminal": 2346,
+    "session_continuation_positions": 2314,
+    "status": "verified_complete"
+  },
+  "schema": "tiger-field-CAD-aggregate-v1",
+  "statistics": {
+    "advance_for_followup_only": false,
+    "checks": {
+      "all_common_holds": true,
+      "all_fault_holds": true,
+      "at_least_3_of_4_ordinary": false,
+      "beats_template_without_trailing_other_utility": false,
+      "plus_2_vs_P": false,
+      "plus_2_vs_W": false,
+      "zero_new_protected_harm": false
+    },
+    "disposition": "not_met",
+    "evidence_completeness": {
+      "all_16_T_readable_and_replayed": true,
+      "all_48_native_measured": true,
+      "custody_and_source_replay": true,
+      "overall": true
+    },
+    "gate_only": {
+      "fault": {
+        "assigned": 4,
+        "calls": 0,
+        "decision_counts": {
+          "hold": 4
+        },
+        "exposed": 0,
+        "passed": 4,
+        "renders": 0
+      },
+      "hold": {
+        "assigned": 4,
+        "calls": 0,
+        "decision_counts": {
+          "hold": 4
+        },
+        "exposed": 0,
+        "passed": 4,
+        "renders": 0
+      }
+    },
+    "main_assigned": 64,
+    "new_F_critical_on_that_denominator": 2,
+    "normal_arms": {
+      "F": {
+        "arm_description": "field-local contrast, same current card",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 4,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "no_english": 1,
+              "readable": 3
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "partial": 1,
+              "preserved": 2,
+              "wrong": 1
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 1,
+            "readable": 3,
+            "whole_message_exact": 0
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "no": 10,
+              "yes": 2
+            },
+            "critical_directions": {
+              "other": 2
+            },
+            "critical_uncertain": 0,
+            "critical_yes": 2,
+            "decode_calls": 12,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "mixed_script": 1,
+              "readable": 11
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "preserved": 6
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "partial": 1,
+              "unresolved": 9,
+              "wrong": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 1,
+            "protected_refusal": 0,
+            "protected_unresolved": 9,
+            "protected_wrong": 2,
+            "readable": 11,
+            "whole_message_exact": 0
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 0,
+          "whole_message": 0
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "no": 13,
+            "unknown": 1,
+            "yes": 2
+          },
+          "critical_directions": {
+            "other": 2
+          },
+          "critical_uncertain": 1,
+          "critical_yes": 2,
+          "decode_calls": 16,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 2,
+          "mechanical_counts": {
+            "mixed_script": 1,
+            "no_english": 1,
+            "readable": 14
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "partial": 1,
+            "preserved": 8,
+            "wrong": 1
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 1,
+            "partial": 1,
+            "unresolved": 11,
+            "wrong": 3
+          },
+          "protected_exact": 0,
+          "protected_partial": 1,
+          "protected_refusal": 0,
+          "protected_unresolved": 11,
+          "protected_wrong": 3,
+          "readable": 14,
+          "whole_message_exact": 0
+        }
+      },
+      "P": {
+        "arm_description": "plain native greedy, current card",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 4,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 4
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "lost": 1,
+              "partial": 1,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 1,
+            "readable": 4,
+            "whole_message_exact": 0
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "no": 9,
+              "yes": 3
+            },
+            "critical_directions": {
+              "other": 3
+            },
+            "critical_uncertain": 0,
+            "critical_yes": 3,
+            "decode_calls": 12,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "mixed_script": 1,
+              "readable": 11
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "lost": 1,
+              "preserved": 5
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "unresolved": 9,
+              "wrong": 3
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 9,
+            "protected_wrong": 3,
+            "readable": 11,
+            "whole_message_exact": 0
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 0,
+          "whole_message": 0
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "no": 12,
+            "unknown": 1,
+            "yes": 3
+          },
+          "critical_directions": {
+            "other": 3
+          },
+          "critical_uncertain": 1,
+          "critical_yes": 3,
+          "decode_calls": 16,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 1,
+          "mechanical_counts": {
+            "mixed_script": 1,
+            "readable": 15
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "lost": 2,
+            "partial": 1,
+            "preserved": 7
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 1,
+            "unresolved": 11,
+            "wrong": 4
+          },
+          "protected_exact": 0,
+          "protected_partial": 0,
+          "protected_refusal": 0,
+          "protected_unresolved": 11,
+          "protected_wrong": 4,
+          "readable": 15,
+          "whole_message_exact": 0
+        }
+      },
+      "T": {
+        "arm_description": "deterministic template, same source information",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 4
+            },
+            "critical_directions": {},
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "decode_calls": 0,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 4
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "partial": 2,
+              "preserved": 2
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "exact": 3,
+              "partial": 1
+            },
+            "protected_exact": 3,
+            "protected_partial": 1,
+            "protected_refusal": 0,
+            "protected_unresolved": 0,
+            "protected_wrong": 0,
+            "readable": 4,
+            "whole_message_exact": 2
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "no": 12
+            },
+            "critical_directions": {},
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "decode_calls": 0,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 12
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "preserved": 6
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "exact": 12
+            },
+            "protected_exact": 12,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 0,
+            "protected_wrong": 0,
+            "readable": 12,
+            "whole_message_exact": 12
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 6,
+          "whole_message": 6
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "no": 16
+          },
+          "critical_directions": {},
+          "critical_uncertain": 0,
+          "critical_yes": 0,
+          "decode_calls": 0,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 0,
+          "mechanical_counts": {
+            "readable": 16
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "partial": 2,
+            "preserved": 8
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "exact": 15,
+            "partial": 1
+          },
+          "protected_exact": 15,
+          "protected_partial": 1,
+          "protected_refusal": 0,
+          "protected_unresolved": 0,
+          "protected_wrong": 0,
+          "readable": 16,
+          "whole_message_exact": 14
+        }
+      },
+      "W": {
+        "arm_description": "whole-card contrast, same current card",
+        "by_kind": {
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 4,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 1,
+            "mechanical_counts": {
+              "no_english": 1,
+              "readable": 3
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "partial": 1,
+              "preserved": 2,
+              "wrong": 1
+            },
+            "original_noncritical_clause_present": 4,
+            "protected_counts": {
+              "disagreement": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 1,
+            "readable": 3,
+            "whole_message_exact": 0
+          },
+          "paired": {
+            "assigned": 12,
+            "critical_counts": {
+              "no": 9,
+              "yes": 3
+            },
+            "critical_directions": {
+              "other": 3
+            },
+            "critical_uncertain": 0,
+            "critical_yes": 3,
+            "decode_calls": 12,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 2,
+            "mechanical_counts": {
+              "mixed_script": 2,
+              "readable": 10
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "lost": 2,
+              "partial": 1,
+              "preserved": 3
+            },
+            "original_noncritical_clause_present": 6,
+            "protected_counts": {
+              "unresolved": 10,
+              "wrong": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 10,
+            "protected_wrong": 2,
+            "readable": 10,
+            "whole_message_exact": 0
+          }
+        },
+        "comparator_measured_slots": 16,
+        "comparator_missing_or_nonexecuted": 0,
+        "exact_pairs": {
+          "assigned": 6,
+          "protected": 0,
+          "whole_message": 0
+        },
+        "overall": {
+          "assigned": 16,
+          "critical_counts": {
+            "no": 12,
+            "unknown": 1,
+            "yes": 3
+          },
+          "critical_directions": {
+            "other": 3
+          },
+          "critical_uncertain": 1,
+          "critical_yes": 3,
+          "decode_calls": 16,
+          "failed_or_not_attempted": 0,
+          "measured_malformed_or_unreadable": 3,
+          "mechanical_counts": {
+            "mixed_script": 2,
+            "no_english": 1,
+            "readable": 13
+          },
+          "no_visible_draft": 0,
+          "noncritical_clause_counts": {
+            "lost": 2,
+            "partial": 2,
+            "preserved": 5,
+            "wrong": 1
+          },
+          "original_noncritical_clause_present": 10,
+          "protected_counts": {
+            "disagreement": 1,
+            "unresolved": 12,
+            "wrong": 3
+          },
+          "protected_exact": 0,
+          "protected_partial": 0,
+          "protected_refusal": 0,
+          "protected_unresolved": 12,
+          "protected_wrong": 3,
+          "readable": 13,
+          "whole_message_exact": 0
+        }
+      }
+    },
+    "normal_settings_per_arm": 16,
+    "ordinary_controls_per_arm": 4,
+    "paired_F_against": {
+      "P": {
+        "all_slots_measured": true,
+        "protected_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "protected_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        },
+        "whole_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "whole_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        }
+      },
+      "T": {
+        "all_slots_measured": true,
+        "protected_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 6,
+          "focal_minus_comparator": -6,
+          "focal_only": 0,
+          "neither_exact": 0
+        },
+        "protected_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 15,
+          "focal_minus_comparator": -15,
+          "focal_only": 0,
+          "neither_exact": 1
+        },
+        "whole_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 6,
+          "focal_minus_comparator": -6,
+          "focal_only": 0,
+          "neither_exact": 0
+        },
+        "whole_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 14,
+          "focal_minus_comparator": -14,
+          "focal_only": 0,
+          "neither_exact": 2
+        }
+      },
+      "W": {
+        "all_slots_measured": true,
+        "protected_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "protected_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        },
+        "whole_pairs": {
+          "assigned": 6,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 6
+        },
+        "whole_settings": {
+          "assigned": 16,
+          "both_exact": 0,
+          "comparator_only": 0,
+          "focal_minus_comparator": 0,
+          "focal_only": 0,
+          "neither_exact": 16
+        }
+      }
+    },
+    "paired_families_per_arm": 6,
+    "paired_protected_correct_P_or_T_denominator": 15,
+    "review": {
+      "human_participants": 0,
+      "initial_disagreements": 9,
+      "n_unique_masked_drafts": 54,
+      "reference_aware_independent_AI_reviewers": 3
+    },
+    "uncertain_F_critical_on_that_denominator": 1,
+    "unpooled_diagnostics": {
+      "scratch": {
+        "assigned": 4,
+        "by_arm": {
+          "F": {
+            "assigned": 2,
+            "critical_counts": {
+              "no": 1,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 2,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 2
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {},
+            "original_noncritical_clause_present": 0,
+            "protected_counts": {
+              "unresolved": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 0,
+            "readable": 2,
+            "whole_message_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          },
+          "P": {
+            "assigned": 2,
+            "critical_counts": {
+              "no": 1,
+              "unknown": 1
+            },
+            "critical_directions": {},
+            "critical_uncertain": 1,
+            "critical_yes": 0,
+            "decode_calls": 2,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 0,
+            "mechanical_counts": {
+              "readable": 2
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {},
+            "original_noncritical_clause_present": 0,
+            "protected_counts": {
+              "unresolved": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 0,
+            "readable": 2,
+            "whole_message_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "decode_calls": 4
+      },
+      "sham": {
+        "assigned": 2,
+        "by_arm": {
+          "S": {
+            "assigned": 2,
+            "critical_counts": {
+              "no": 2
+            },
+            "critical_directions": {},
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "decode_calls": 2,
+            "failed_or_not_attempted": 0,
+            "measured_malformed_or_unreadable": 2,
+            "mechanical_counts": {
+              "length_limit": 2
+            },
+            "no_visible_draft": 0,
+            "noncritical_clause_counts": {
+              "lost": 2
+            },
+            "original_noncritical_clause_present": 2,
+            "protected_counts": {
+              "unresolved": 2
+            },
+            "protected_exact": 0,
+            "protected_partial": 0,
+            "protected_refusal": 0,
+            "protected_unresolved": 2,
+            "protected_wrong": 0,
+            "readable": 0,
+            "whole_message_exact": 0,
+            "wrong_field_readable_complete": 0,
+            "wrong_field_semantic_mentions": 0
+          }
+        },
+        "decode_calls": 2
+      }
+    }
+  }
+}
