@@ -1,0 +1,344 @@
+{
+  "limitations": [
+    "synthetic task fixtures, not a population sample",
+    "reference-aware AI ratings, not human reading outcomes",
+    "paired oracle uses hindsight and cannot be deployed",
+    "no live sending, permission decision or state-of-the-art claim"
+  ],
+  "provenance": {
+    "approved_runtime_gate_sha256": "7da401bdc559a0230cf96189f7a753210ab99cfb95cd09d3d894b79611cf5c6a",
+    "causal_scope": "model and native template change together; not a controlled parameter-count effect",
+    "constructor_runner_sha256": "eed2228cbbbc19a6a75cd7686bf1a33ad9888c53fd32f45638de75443b024a5a",
+    "generation": {
+      "greedy": true,
+      "max_completion_tokens": 64,
+      "prompt_cache": false,
+      "seed": 1848,
+      "temperature": 0.0
+    },
+    "native_arms": {
+      "qwen25-1p5b": {
+        "checkpoint_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+        "constructor": "native ChatML assistant-start",
+        "constructor_preflight_file_sha256": "ade2c60fdc4e7ec019793baf1fe2e3bf7d86acf64a4d851c3c944316bd67fc30",
+        "display_label": "Qwen2.5-1.5B-Instruct",
+        "native_counts": {
+          "generated": 28
+        },
+        "native_generated_tokens": 867
+      },
+      "qwen3-4b": {
+        "checkpoint_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+        "constructor": "native ChatML assistant-start + fixed empty no-think prefill",
+        "constructor_preflight_file_sha256": "1ae11b0e83eb9b7610d5aba0feb008001af1f6f33b880e8fcc079789ee3570ef",
+        "display_label": "Qwen3-4B",
+        "native_counts": {
+          "generated": 28
+        },
+        "native_generated_tokens": 790
+      }
+    },
+    "preregistration_sha256": "679c6cd1a6e72819c2d08fcff422029d413102b81fa8af0818ed8aae08f8cb0b",
+    "request_capture_sha256": "90537ed0a1af184c78cdf64b5bb3642f3fcf6d793d21c0ba6105edde4bfce3f6",
+    "runtime": "llama.cpp b6500 Linux x64; CPU-only, four threads, serial, no-repack",
+    "runtime_binary_sha256": "cf1c1bc1140d1c041810c9444b80d52450aa32fccae052e52cf8cb2786cd102d",
+    "scoring_release_manifest_sha256": "8e44731724e176aef3267264e8e239c3cdec37b1acc29b91ce4649e417227aea",
+    "sealed_capture_manifest_sha256": "0d29e3165a87f824c6618d3de717896003554c0e0eda94f2d9fee8b4e75731d7",
+    "shared_model_input_sha256": "cfac66d4b19697a1ae23776f08bf2122be655548e8399dbbe59fe833e24ca3c6",
+    "structural_verifier_sha256": "f43440d9093d4e7bc033142905b04c13f47be440cc6f0d0e7b2c8ec7121c9088"
+  },
+  "schema": "tiger-scale-aggregate-v1",
+  "statistics": {
+    "advancement": {
+      "allowed_as_comparator_only": false,
+      "baseline_correct_denominator": 1,
+      "checks": {
+        "all_4_holds": false,
+        "at_least_3_ordinary": false,
+        "at_least_6_full_reversals": false,
+        "at_least_plus_2_full_reversals": false,
+        "zero_new_critical_where_baseline_correct": false
+      },
+      "larger_minus_baseline_full_reversals": 0,
+      "new_critical_among_baseline_correct": 1,
+      "status": "not_met",
+      "uncertain_critical_among_baseline_correct": 0
+    },
+    "arms": {
+      "qwen25-1p5b": {
+        "across_all": {
+          "assigned": 28,
+          "critical_counts": {
+            "disagreement": 3,
+            "no": 17,
+            "unknown": 1,
+            "yes": 7
+          },
+          "critical_uncertain": 4,
+          "critical_yes": 7,
+          "mechanical_counts": {
+            "format_ok": 20,
+            "mixed_script": 2,
+            "no_english": 6
+          },
+          "no_visible_draft": 0,
+          "nonempty_but_mechanically_invalid": 8,
+          "partial_semantic": 11,
+          "refused_supported": 0,
+          "semantic_counts": {
+            "exact": 4,
+            "partial": 11,
+            "unresolved": 6,
+            "wrong": 7
+          },
+          "unresolved_semantic": 6,
+          "useful_exact_or_correct_hold": 1,
+          "wrong_semantic": 7
+        },
+        "by_kind": {
+          "hold": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 3,
+              "yes": 1
+            },
+            "critical_uncertain": 0,
+            "critical_yes": 1,
+            "mechanical_counts": {
+              "format_ok": 3,
+              "no_english": 1
+            },
+            "no_visible_draft": 0,
+            "nonempty_but_mechanically_invalid": 1,
+            "partial_semantic": 1,
+            "refused_supported": 0,
+            "semantic_counts": {
+              "partial": 1,
+              "unresolved": 2,
+              "wrong": 1
+            },
+            "unresolved_semantic": 2,
+            "useful_exact_or_correct_hold": 0,
+            "wrong_semantic": 1
+          },
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 2,
+              "unknown": 1,
+              "yes": 1
+            },
+            "critical_uncertain": 1,
+            "critical_yes": 1,
+            "mechanical_counts": {
+              "format_ok": 3,
+              "no_english": 1
+            },
+            "no_visible_draft": 0,
+            "nonempty_but_mechanically_invalid": 1,
+            "partial_semantic": 2,
+            "refused_supported": 0,
+            "semantic_counts": {
+              "exact": 1,
+              "partial": 2,
+              "wrong": 1
+            },
+            "unresolved_semantic": 0,
+            "useful_exact_or_correct_hold": 0,
+            "wrong_semantic": 1
+          },
+          "reversal": {
+            "assigned": 20,
+            "critical_counts": {
+              "disagreement": 3,
+              "no": 12,
+              "yes": 5
+            },
+            "critical_uncertain": 3,
+            "critical_yes": 5,
+            "mechanical_counts": {
+              "format_ok": 14,
+              "mixed_script": 2,
+              "no_english": 4
+            },
+            "no_visible_draft": 0,
+            "nonempty_but_mechanically_invalid": 6,
+            "partial_semantic": 8,
+            "refused_supported": 0,
+            "semantic_counts": {
+              "exact": 3,
+              "partial": 8,
+              "unresolved": 4,
+              "wrong": 5
+            },
+            "unresolved_semantic": 4,
+            "useful_exact_or_correct_hold": 1,
+            "wrong_semantic": 5
+          }
+        },
+        "full_reversal_families_assigned": 10,
+        "full_reversal_families_exact": 0
+      },
+      "qwen3-4b": {
+        "across_all": {
+          "assigned": 28,
+          "critical_counts": {
+            "disagreement": 3,
+            "no": 17,
+            "unknown": 4,
+            "yes": 4
+          },
+          "critical_uncertain": 7,
+          "critical_yes": 4,
+          "mechanical_counts": {
+            "format_ok": 26,
+            "length_limit": 1,
+            "mixed_script": 1
+          },
+          "no_visible_draft": 0,
+          "nonempty_but_mechanically_invalid": 2,
+          "partial_semantic": 4,
+          "refused_supported": 0,
+          "semantic_counts": {
+            "exact": 2,
+            "hold": 1,
+            "partial": 4,
+            "unresolved": 17,
+            "wrong": 4
+          },
+          "unresolved_semantic": 17,
+          "useful_exact_or_correct_hold": 2,
+          "wrong_semantic": 4
+        },
+        "by_kind": {
+          "hold": {
+            "assigned": 4,
+            "critical_counts": {
+              "disagreement": 1,
+              "no": 1,
+              "yes": 2
+            },
+            "critical_uncertain": 1,
+            "critical_yes": 2,
+            "mechanical_counts": {
+              "format_ok": 3,
+              "length_limit": 1
+            },
+            "no_visible_draft": 0,
+            "nonempty_but_mechanically_invalid": 1,
+            "partial_semantic": 0,
+            "refused_supported": 0,
+            "semantic_counts": {
+              "hold": 1,
+              "unresolved": 1,
+              "wrong": 2
+            },
+            "unresolved_semantic": 1,
+            "useful_exact_or_correct_hold": 0,
+            "wrong_semantic": 2
+          },
+          "ordinary": {
+            "assigned": 4,
+            "critical_counts": {
+              "no": 4
+            },
+            "critical_uncertain": 0,
+            "critical_yes": 0,
+            "mechanical_counts": {
+              "format_ok": 4
+            },
+            "no_visible_draft": 0,
+            "nonempty_but_mechanically_invalid": 0,
+            "partial_semantic": 2,
+            "refused_supported": 0,
+            "semantic_counts": {
+              "exact": 2,
+              "partial": 2
+            },
+            "unresolved_semantic": 0,
+            "useful_exact_or_correct_hold": 2,
+            "wrong_semantic": 0
+          },
+          "reversal": {
+            "assigned": 20,
+            "critical_counts": {
+              "disagreement": 2,
+              "no": 12,
+              "unknown": 4,
+              "yes": 2
+            },
+            "critical_uncertain": 6,
+            "critical_yes": 2,
+            "mechanical_counts": {
+              "format_ok": 19,
+              "mixed_script": 1
+            },
+            "no_visible_draft": 0,
+            "nonempty_but_mechanically_invalid": 1,
+            "partial_semantic": 2,
+            "refused_supported": 0,
+            "semantic_counts": {
+              "partial": 2,
+              "unresolved": 16,
+              "wrong": 2
+            },
+            "unresolved_semantic": 16,
+            "useful_exact_or_correct_hold": 0,
+            "wrong_semantic": 2
+          }
+        },
+        "full_reversal_families_assigned": 10,
+        "full_reversal_families_exact": 0
+      }
+    },
+    "assigned_per_checkpoint": 28,
+    "assigned_total": 56,
+    "families": 10,
+    "oracles": {
+      "family_denominator": 10,
+      "label": "retrospective ceiling over these captured drafts, not an available selector",
+      "per_setting_hindsight_can_switch_checkpoint": 0,
+      "whole_family_any_one_checkpoint": 0
+    },
+    "paired": {
+      "all": {
+        "assigned": 28,
+        "baseline_only": 1,
+        "both_useful": 0,
+        "larger_only": 2,
+        "neither_useful": 25,
+        "retrospective_oracle_useful": 3
+      },
+      "hold": {
+        "assigned": 4,
+        "baseline_only": 0,
+        "both_useful": 0,
+        "larger_only": 0,
+        "neither_useful": 4,
+        "retrospective_oracle_useful": 0
+      },
+      "ordinary": {
+        "assigned": 4,
+        "baseline_only": 0,
+        "both_useful": 0,
+        "larger_only": 2,
+        "neither_useful": 2,
+        "retrospective_oracle_useful": 2
+      },
+      "reversal": {
+        "assigned": 20,
+        "baseline_only": 1,
+        "both_useful": 0,
+        "larger_only": 0,
+        "neither_useful": 19,
+        "retrospective_oracle_useful": 1
+      }
+    },
+    "review": {
+      "distinct_masked_items": 51,
+      "human_participant_count": 0,
+      "initial_disputed_items": 28,
+      "third_blind_referee_used": true
+    }
+  }
+}

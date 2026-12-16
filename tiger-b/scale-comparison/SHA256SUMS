@@ -1,0 +1,7 @@
+06deee8d2233bd1e44302b3913e0512fdf11d90b0a02b6729fc969f32b705744  ./README.md
+0ef40e82192015de0866283d0e15af2d76db6e8797bbf7a03470e1f01053f8ac  ./RELEASE-SCHEMA.md
+41fcc5b64be40aede360cf0c044f6a3091e7efd125470445df91caff323ab97a  ./aggregate-scale-v1.json
+05e040b02f95ec47fab0f6cd35f583e7283d8c94ba6a6ccef9ba922a027e1ff2  ./independent-recount.json
+a7e82d5810da6d63846dad0777246dc565d1c1e970392f7eee0450aa0cde1a4b  ./independent_totals.py
+01855b6ecec029b451e468576339f9af5d4bcc641e5024f4c78209efe7907e11  ./project_public.py
+7eba108faf5835253142dd72ccceff2760a7c10491c5e5e14630d3fbf38d55e4  ./test_projection.py

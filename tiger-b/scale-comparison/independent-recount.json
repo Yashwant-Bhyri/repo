@@ -1,0 +1,9 @@
+{
+  "adjudicated_items": 28,
+  "critical_new_on_baseline_correct_count": 1,
+  "critical_uncertain_on_baseline_correct_count": 0,
+  "exact_public_projection_sha256": "41fcc5b64be40aede360cf0c044f6a3091e7efd125470445df91caff323ab97a",
+  "masked_items": 51,
+  "slots": 56,
+  "strict_private_grade_recount": "passed"
+}

@@ -1,0 +1,11 @@
+# Aggregate-only scale projection
+
+project_public.py takes the adjudicated private score artifact and the six-file read-only capture seal. It produces a public JSON using a strict field allowlist, without raw generations, optional internal reasoning, review notes, reviewer/packet/case IDs, fixture answer fields, or absolute paths. The original source, raw capture, grades, and join remain with the operator; a public reader can inspect computations and toy tests, not independently double-check private per-draft scoring from aggregate data alone.
+
+Assigned is always 28 per checkpoint: 20 reversal settings, four deliberate holds, four ordinary supported controls. Full reversal uses the 10 paired families, both settings in the same arm. Required holds and controls keep denominators of four each. Useful means a strict, readable, supported response or a correctly scoped explicit hold; one supported refusal never becomes useful. No-visible-draft means not attempted, failed, empty, or withheld unexpected reasoning. Nonempty malformed drafts cannot pass but may still carry visible wrong/critical claims; these semantic counts deliberately overlap mechanical counts. All table figures use assigned denominators, not only clean attempts. “Critical uncertain” retains unknown, unassessed and unresolved disagreement.
+
+Paired table reports successes both/only each/neither for the very same assigned settings. Oracle is hindsight over the observed drafts only. Family-level “any one checkpoint” only gives credit if either one checkpoint got both sides; a per-setting oracle may switch between checkpoints within the pair. Neither is a validated selector or an achievable system result.
+
+Constructor identity is exact weight, native preflight-file, runner binary and source pins. The larger model is not a controlled scale intervention: checkpoint generation and its native no-think construction both differ. The projected gate is recomputed independently and must match the frozen private scorer. Output excludes counterexample prose; any safe, exact non-PII examples shown publicly must receive separate material review.
+
+Toy tests: python3 -B -m unittest -v test_projection. Operator projection after approved adjudication: python3 -B project_public.py ADJUDICATED_SCORE READ_ONLY_CAPTURE_INTAKE. This schema stage does not imply public posting authorization.
