@@ -1,0 +1,64 @@
+{
+  "catalog": {
+    "harbor-exhibit-press-kit": {
+      "actions": {
+        "deadline": "submit",
+        "permission": "publish",
+        "quantity": "distribute"
+      },
+      "actor": "press-coordinator",
+      "asset": [
+        "edited exhibit stills",
+        "展览的已编辑静帧"
+      ],
+      "audience": [
+        "accredited press desk",
+        "获准媒体服务台"
+      ],
+      "subject": [
+        "harbor exhibit press kit",
+        "港湾展览媒体资料包"
+      ],
+      "unit": [
+        "press passes",
+        "媒体通行证"
+      ]
+    },
+    "north-atelier-audio": {
+      "actions": {
+        "deadline": "submit",
+        "permission": "record",
+        "quantity": "allocate"
+      },
+      "actor": "audio-custodian",
+      "asset": [
+        "rehearsal audio",
+        "排练音频"
+      ],
+      "audience": [
+        "internal sound review team",
+        "内部声音审核组"
+      ],
+      "subject": [
+        "north atelier rehearsal audio",
+        "北工坊排练音频"
+      ],
+      "unit": [
+        "internal listening places",
+        "内部试听名额"
+      ]
+    }
+  },
+  "catalog_pin": "de6d2a9e4b33addab6110bc7abc504bb047396afafef3815ef0f2fa18d8c7531",
+  "renderer_sha256": "d676f2f42b8ad0d484cd66f6be2e197b6127d48c75960505345ea7a40e18a286",
+  "slot_order": [
+    "permission",
+    "deadline",
+    "quantity"
+  ],
+  "styles": [
+    "card",
+    "sentence"
+  ],
+  "version": "draft-proof-v1"
+}

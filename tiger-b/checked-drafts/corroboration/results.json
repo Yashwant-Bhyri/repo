@@ -1,0 +1,10 @@
+{
+  "counterexamples": [],
+  "routes": {
+    "ask_private_proposal": 7,
+    "hold": 497,
+    "private_fact_preview": 8
+  },
+  "scope": "Exhaustive abstract synthetic worlds, not rates, users or independent field observations.",
+  "tested_worlds": 512
+}

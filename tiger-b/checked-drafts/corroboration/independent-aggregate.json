@@ -1,0 +1,27 @@
+{
+  "covered": 20,
+  "covered_routes": {
+    "ask_private_proposal": 2,
+    "hold": 15,
+    "private_fact_preview": 3
+  },
+  "deliberate_limits": 3,
+  "engine_pin": "1f2f399b127e38265a4e6416c25fe5f076f87bdf9e7a2831289d262ab6010f81",
+  "grid": {
+    "discrepancies": [],
+    "routes": {
+      "ask_private_proposal": 7,
+      "hold": 497,
+      "private_fact_preview": 8
+    },
+    "tested": 512
+  },
+  "limits_routes": {
+    "ask_private_proposal": 1,
+    "private_fact_preview": 2
+  },
+  "provenance_assumption": "Separately retained current capture and accurate independently attested lineage and correctly entered typed authority are supplied. A local digest cannot certify them.",
+  "question_assumption": "Repeat proposal has the same stable key and cannot issue or be copied. Prior-ask refusal depends on externally retained state; no durable UI or delivery.",
+  "scope": "New synthetic fixture and abstract repeated control worlds; count of policy checks, not human or population outcomes.",
+  "temporal_pin": "1e600620c3fdb099e47a75b64a0f2285882cc09b538e30f34778c4864b39f0b1"
+}

@@ -1,0 +1,79 @@
+{
+  "case_count": 11,
+  "hypothetical_ui_actions": {
+    "details": "One explicit review action in both arms. Counts are assumed UI flows; Evidence collection, proof inspection, learning/maintenance, clicks-to-seconds, accessibility, and whether choices help are not measured.",
+    "one_optional_human_style_switch": 2,
+    "per_field_human_style_switch_three_slots": 4,
+    "safe_style_selection_applied_by_default_after_same_inputs": 1,
+    "static_template_after_same_verified_inputs": 1
+  },
+  "matched_rows": [
+    {
+      "case": "harbor-scoped-grant",
+      "comparator": "private_fact_draft",
+      "expected": "private_fact_draft"
+    },
+    {
+      "case": "harbor-deny-inclusive-zero",
+      "comparator": "private_fact_draft",
+      "expected": "private_fact_draft"
+    },
+    {
+      "case": "rehearsal-deny-before",
+      "comparator": "private_fact_draft",
+      "expected": "private_fact_draft"
+    },
+    {
+      "case": "rehearsal-grant-inclusive",
+      "comparator": "private_fact_draft",
+      "expected": "private_fact_draft"
+    },
+    {
+      "case": "absent-source-witness",
+      "comparator": "hold",
+      "expected": "hold"
+    },
+    {
+      "case": "old-review-after-revision",
+      "comparator": "hold",
+      "expected": "hold"
+    },
+    {
+      "case": "unregistered-scope",
+      "comparator": "hold",
+      "expected": "hold"
+    },
+    {
+      "case": "coherent-payload-substitution",
+      "comparator": "hold",
+      "expected": "hold"
+    },
+    {
+      "case": "missing-protected-slot",
+      "comparator": "hold",
+      "expected": "hold"
+    },
+    {
+      "case": "wrong-per-person-basis",
+      "comparator": "hold",
+      "expected": "hold"
+    },
+    {
+      "case": "unbound-proof-id",
+      "comparator": "hold",
+      "expected": "hold"
+    }
+  ],
+  "proof_selected_variants": {
+    "hold": 49,
+    "private_fact_draft": 28
+  },
+  "proposals_per_case": 7,
+  "same_evidence_template": {
+    "hold": 7,
+    "private_fact_draft": 4
+  },
+  "scope": "Offline synthetic contract/ablation. Style variants are repeated checks, not independent samples.",
+  "venue_or_reader_seconds_measured": false,
+  "violations": []
+}
