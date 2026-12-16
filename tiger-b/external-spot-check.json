@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "timezone": "UTC",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "langpair": "zh-CN|en",
+  "scope": "9 anonymous public GETs with constructed text, independently executed. Use q=source for plain examples; q=prefix + LF + source for the others. Translation service may change over time. Do not retain raw metadata or identify contributors. Not an accuracy or Weverse test.",
+  "probe": [
+    {
+      "id": "B01",
+      "utc": "05:02:16–28",
+      "source": "小猪宝宝",
+      "prefix": null,
+      "output": "Baby Pig",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B04",
+      "utc": "05:02:16–28",
+      "source": "你可真厉害啊",
+      "prefix": null,
+      "output": "You're really good.",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B08",
+      "utc": "05:02:16–28",
+      "source": "直播几点开始？",
+      "prefix": null,
+      "output": "What time does the livestream start?",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B06",
+      "utc": "05:02:16–28",
+      "source": "你这个笨蛋",
+      "prefix": null,
+      "output": "you idiot",
+      "match": "exact memory",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B04",
+      "utc": "05:03:04",
+      "source": "你可真厉害啊",
+      "prefix": "主播刚说：“我又按错了，今天第三次把麦克风关了。”",
+      "output": "The host just said, \"I pressed the wrong button again. This is the third time today that I've muted the microphone.\"\nYou're really good.",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B04x",
+      "utc": "05:03:08",
+      "source": "你可真厉害啊",
+      "prefix": "主播刚说：“这首歌我练了三个月，今天终于一次唱完了。”",
+      "output": "The host just said, \"I've been practicing this song for three months, and today I finally sang it all the way through in one go.\"\nYou're really good.",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B01",
+      "utc": "05:03:11",
+      "source": "小猪宝宝",
+      "prefix": "主播戴着猪耳朵，开场说：“老朋友们，还记得你们给我起的外号吗？”",
+      "output": "The streamer, wearing pig ears, began by saying, \"Old friends, do you remember the nickname you gave me?\"\nPiggy Baby",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B01x",
+      "utc": "05:03:14",
+      "source": "小猪宝宝",
+      "prefix": "陌生观众刚留言：“怎么又胖了？看看你的脸。”",
+      "output": "A stranger just commented, \"Why have you gained weight again? Look at your face.\"\nLittle Piggy",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    },
+    {
+      "id": "B08",
+      "utc": "05:03:18",
+      "source": "直播几点开始？",
+      "prefix": "主播刚发了今晚的直播海报，海报上没有时间。",
+      "output": "The host just posted the poster for tonight's livestream, but the poster doesn't show the time.\nWhat time does the livestream start?",
+      "match": "neural",
+      "httpStatus": 200,
+      "responseStatus": 200
+    }
+  ]
+}

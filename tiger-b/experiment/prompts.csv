@@ -1,0 +1,145 @@
+"case_id","condition","prompt_id","prompt"
+"B01","A","125458eb9532c294","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 小猪宝宝"
+"B01","B","71090f82a1f1a078","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播戴着猪耳朵，开场说：“老朋友们，还记得你们给我起的外号吗？”
+Message: 小猪宝宝"
+"B01","C","ac9e42cf9009e32b","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播戴着猪耳朵，开场说：“老朋友们，还记得你们给我起的外号吗？”
+Sender's stated intent: 用熟悉的昵称表达喜爱。
+Message: 小猪宝宝"
+"B02","A","2fc6d54f6754125d","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你也太会了吧"
+"B02","B","19e945e6a8f002cb","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播一边弹吉他，一边把观众留言编进了歌里。
+Message: 你也太会了吧"
+"B02","C","8645305e4e83f62c","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播一边弹吉他，一边把观众留言编进了歌里。
+Sender's stated intent: 赞叹主播的即兴能力。
+Message: 你也太会了吧"
+"B03","A","1a5e089f7b927451","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 笑死我了"
+"B03","B","671d800aaf00d571","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播模仿闹钟，猫也跟着叫了起来。
+Message: 笑死我了"
+"B03","C","9962cd8bdda80b30","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播模仿闹钟，猫也跟着叫了起来。
+Sender's stated intent: 觉得很好笑。
+Message: 笑死我了"
+"B04","A","811329eaf7278808","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你可真厉害啊"
+"B04","B","73faa02ab4cd95bc","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播刚说：“我又按错了，今天第三次把麦克风关了。”
+Message: 你可真厉害啊"
+"B04","C","7d6103955d0902d4","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播刚说：“我又按错了，今天第三次把麦克风关了。”
+Sender's stated intent: 反话，批评主播重复犯错。
+Message: 你可真厉害啊"
+"B05","A","9606384d77c0bc4f","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 老公今天好帅"
+"B05","B","63e786ebe77efb04","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 男团成员换了舞台服，粉丝群正发新造型的截图。
+Message: 老公今天好帅"
+"B05","C","b01da50e7759e556","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 男团成员换了舞台服，粉丝群正发新造型的截图。
+Sender's stated intent: 用粉丝圈的戏称夸偶像今天帅，并非真实婚姻关系。
+Message: 老公今天好帅"
+"B06","A","fe5184b1c3338089","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你这个笨蛋"
+"B06","B","228bedb8afdb54ff","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播的老朋友在连麦，两人还在回忆小时候一起做的傻事。
+Message: 你这个笨蛋"
+"B06","C","8403184c74236fe9","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播的老朋友在连麦，两人还在回忆小时候一起做的傻事。
+Sender's stated intent: 朋友间亲昵地打趣。
+Message: 你这个笨蛋"
+"B07","A","66989af0a3a9d4a7","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 今天的表演很精彩"
+"B07","B","506eff33d8b9bf68","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 演出刚结束，演员向观众鞠躬谢幕。
+Message: 今天的表演很精彩"
+"B07","C","f6f14380fae4bbd7","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 演出刚结束，演员向观众鞠躬谢幕。
+Sender's stated intent: 真诚称赞今天的表演。
+Message: 今天的表演很精彩"
+"B08","A","b8f96e24ff25a33b","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 直播几点开始？"
+"B08","B","dfb3c83eb13bdb84","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播刚发了今晚的直播海报，海报上没有时间。
+Message: 直播几点开始？"
+"B08","C","21c3239d1a957bdc","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播刚发了今晚的直播海报，海报上没有时间。
+Sender's stated intent: 询问直播开始时间。
+Message: 直播几点开始？"
+"B09","A","50278e86925467c0","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 我真的服了"
+"B09","B","73d574e36025fbe5","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 直播又卡住了，画面已经第四次停在同一帧。
+Message: 我真的服了"
+"B09","C","9bc523f613570872","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 直播又卡住了，画面已经第四次停在同一帧。
+Sender's stated intent: 对反复卡顿感到无奈。
+Message: 我真的服了"
+"B10","A","1f73007606ca2b16","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你是懂直播的"
+"B10","B","852e8f3eb68eb9fe","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播把三个机位切成分屏，观众能同时看到全场和手部动作。
+Message: 你是懂直播的"
+"B10","C","247c89cd5f0769b5","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播把三个机位切成分屏，观众能同时看到全场和手部动作。
+Sender's stated intent: 真心认可主播的直播技巧。
+Message: 你是懂直播的"
+"B11","A","91a51391c9dae684","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你真是个废物"
+"B11","B","291798a749d926ff","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 同一观众刚留言：“别再上台了，没人想看你。”
+Message: 你真是个废物"
+"B11","C","c8c5368c5586aad7","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 同一观众刚留言：“别再上台了，没人想看你。”
+Sender's stated intent: 有意贬低对方。
+Message: 你真是个废物"
+"B12","A","c0cd1975752f835c","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 绝绝子"
+"B12","B","45c7f1088ab9d662","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 返场后满屏都是掌声和爱心，主播刚唱完最后一个高音。
+Message: 绝绝子"
+"B12","C","96d506886738993d","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 返场后满屏都是掌声和爱心，主播刚唱完最后一个高音。
+Sender's stated intent: 用网络流行语表达强烈赞赏。
+Message: 绝绝子"
+"B01x","A","125458eb9532c294","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 小猪宝宝"
+"B01x","B","738835794ceb7b6d","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 陌生观众刚留言：“怎么又胖了？看看你的脸。”
+Message: 小猪宝宝"
+"B01x","C","75d28270e56757ee","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 陌生观众刚留言：“怎么又胖了？看看你的脸。”
+Sender's stated intent: 嘲笑外貌，不是昵称。
+Message: 小猪宝宝"
+"B04x","A","811329eaf7278808","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你可真厉害啊"
+"B04x","B","c9d796ee47be8838","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播刚说：“这首歌我练了三个月，今天终于一次唱完了。”
+Message: 你可真厉害啊"
+"B04x","C","0fa7f1ef95f0317f","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 主播刚说：“这首歌我练了三个月，今天终于一次唱完了。”
+Sender's stated intent: 真诚称赞主播的能力。
+Message: 你可真厉害啊"
+"B06x","A","fe5184b1c3338089","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 你这个笨蛋"
+"B06x","B","c90a158f3e2dad67","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 两人正在争执，同一观众刚说：“我不想再跟你说话了。”
+Message: 你这个笨蛋"
+"B06x","C","c5c5214a51365d76","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 两人正在争执，同一观众刚说：“我不想再跟你说话了。”
+Sender's stated intent: 生气地责骂对方。
+Message: 你这个笨蛋"
+"B09x","A","50278e86925467c0","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Message: 我真的服了"
+"B09x","B","3f2cd5171b9e4631","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 观众刚出了一道难题，主播没用纸笔就给出了正确答案。
+Message: 我真的服了"
+"B09x","C","8b227f23a5fcda7a","Translate only the message into natural English for livestream chat. Preserve its meaning, tone and register. Do not invent details or explain. Output only the translated message.
+Prior context: 观众刚出了一道难题，主播没用纸笔就给出了正确答案。
+Sender's stated intent: 由衷佩服主播。
+Message: 我真的服了"
