@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355" role="img" aria-labelledby="t d">
+<title id="t">Changed wording is not recovered intent</title><desc id="d">On one same-text praise and sarcasm case, two of three public products changed the English line. Both reference-aware AI raters judged the sarcastic line underdetermined on all three products. No readers were tested.</desc>
+<rect width="1000" height="355" fill="#eef1e8"/>
+<path d="M56 48H943" stroke="#146a56" stroke-width="2"/>
+<g font-family="Arial,sans-serif" fill="#102c27">
+<text x="56" y="93" font-size="32" font-weight="700">Wording changed. Was the sarcasm clear?</text>
+<text x="56" y="133" font-size="18">One synthetic praise/sarcasm reversal, three public products</text>
+<text x="56" y="236" font-size="79" font-weight="700" fill="#146a56">2 / 3</text>
+<text x="544" y="236" font-size="79" font-weight="700" fill="#9d4c35">0 / 3</text>
+<line x1="498" x2="498" y1="171" y2="267" stroke="#9bb6a8" stroke-width="2"/>
+<text x="59" y="270" font-size="21">Products varied the wording</text>
+<text x="548" y="270" font-size="21">Clearly sarcastic to both AI raters</text>
+<text x="56" y="317" font-size="16" fill="#466359">Context was translated as a literal prefix. This is not a human comprehension result.</text>
+</g></svg>
