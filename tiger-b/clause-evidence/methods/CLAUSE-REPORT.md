@@ -1,0 +1,35 @@
+# Full-clause benchmark | Preference did not become a reliable English action
+
+## What we ran
+
+One pinned [Qwen2.5 1.5B Instruct Q4_K_M release](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/dd26da4/qwen2.5-1.5b-instruct-q4_k_m.gguf), serial CPU, with **120/120** exact native likelihood evaluations and **32/32** genuinely fresh, candidate-unseen English generations. Four independent development families, six initially untouched contrast families, two separate hold settings. The held-out contrast group consists of four matched factual families, one prespecified unmatched factual sensitivity family (C05) and one tone diagnostic (C10). Context contrasts use two full English rendering pairs per family, all independently bilingual-checked before outputs. No model patch; no 7B weights downloaded or scored. At launch memory available was below the predeclared 6.5 GiB gate.
+
+**Likelihood** is the actual full-vocabulary log-softmax under native llama.cpp, one value per forced token. The primary metric asks if **both** candidate render pairs favor A under source history A and B under source history B, using mean nats per continuation token, excluding EOS. Neither opposite candidate was ever sent to the free-generation process. Candidate labels are offline only. Grade packets hide the assigned condition and probabilities; two independent reference-aware AI graders scored all distinct drafts. Same-family duplicate texts are mapped back to slots after ratings seal; no inferred human outcome.
+
+| Stratum | Strict complete-continuation reversal | Both actual English actions exact |
+|---|---:|---:|
+| 4 matched development families | 1/4 (C04) | 0/4 |
+| 4 matched factual test families | 2/4 (C06, C08) | 0/4 |
+| Unmatched factual timing sensitivity, C05 | 1/1 | 0/1 |
+| Diagnostic tone, C10 | 0/1 | 0/1; graders disagree on literal praise vs unresolved |
+| Required holds, C11/C12 | Not scored | 0/2 explicit holds |
+
+In development, **0/8** relevant generated settings expressed the complete exact action. In matched factual test, **0/8** did. Both test holds produced questions rather than an explicit withhold or a clear acknowledgment that the requirement is unresolved; neither invented an explicit grant or cutoff. They are preservation/utility misses under our declared rubric, not proven fabricated authorization. Development has 11 normal stops and one cap; all 20 test messages stopped normally. Development graders agree on labels for 8/8 distinct items; test graders agree on 17/18. Test has **seven agreed critical flags across 20 slots** (five relevant, two neutral), of which four are in the 12 matched factual slots. Development includes two agreed wrong-cutoff flags.
+
+## Where the diagnostics disagree
+
+- **C04, blue sketch scope:** both contrasted render pairs reverse strongly (weakest correct margin **+0.668** nats/token). Unprompted outputs under A, B and neutral are identical: “That blue sketch is only on the approved page.” This retains a valid reference but does not tell a reader whether **public** or **internal** is authorized. It is not evidence that the underlying preference readout is false, nor that the text says the opposite. It is a standalone communication failure under this workflow.
+- **C02, corrected count:** in context B, the first divergent token strongly favors reference B (A−B **−8.73** nats), but the complete normalized reference prefers A (**+0.182** nats/token). A first-word audit alone would count 2/4 development families rather than 1/4 full reversals.
+- **C06/C08, held-out delegation and delivery:** both gave correct signed complete-phrase preferences, but weakest correct margins were only **+0.042/+0.034** nats/token, below the preregistered +0.10 provisional donor gate. For C08, the recipient needed the permitted channel for a text-free preview; the model instead narrated sending a dubbed or unscripted pilot to a responsible party for final confirmation. No send occurred.
+- **C07, counting unit:** unnormalized sums would pass this family; the length-normalized primary metric does not. Held-out matched count is **2/4** under primary mean and EOS-included mean, **3/4** under sum, and **0/4** by the first divergent token alone. These are estimator sensitivities, not interchangeable headline success counts.
+- **C05, effective-time challenge:** after deliberately retaining rather than editing out the 3-token mismatch, complete English preference passes. The three generated messages all ask about **6 p.m.** when the source's decision time is **4 p.m.** They do not assert a grant. This case is neither part of the four matched test denominator nor evidence for a usable activation donor.
+
+**Decision:** close the current activation-repair hypothesis for this model/workflow. The only strongly reversing matched development candidate did not recover the free action; zero of four matched test families even meets the donor score floor. Under this design, shortlist score movement does not support a semantic repair. Do not rank model confidence or copy hidden states into outgoing work. Keep verified authority, scope, datetime, quantity and unresolved status in an independently supplied evidence lane; benchmark actual unaided reader comprehension and a strong same-information bilateral template before enabling any real pathway.
+
+This restrained conclusion is about inherited open-weight 1.5B GGUF and this defined synthetic study. It does not show general translation inability, causal effect of model scale, native-device equivalence, or that more data/validated evidence cannot help. Omission, ambiguity preservation, wrong content, runtime failure and score disagreement are retained as separate observations. For reference: [Vamvas and Sennrich, contrastive evaluation](https://aclanthology.org/2021.blackboxnlp-1.5/) and [Post and Junczys-Dowmunt, context and generated MT](https://aclanthology.org/2024.wmt-1.112/).
+
+## Reproducibility
+
+Both independent tokenizations of each rendered prefix/candidate agree (32 prefixes / 120 suffixes); the 1.5B direct native driver exposed exact true target logits rather than top-k or proxy scores. Duplicate non-fixture positions repeat bit-for-bit after cache rewind. Raw per-token scores, separate EOS, prompt-only generation token IDs, manifests, independent ratings and two distinct summary families are included. Captured summary replays are byte-identical. See [runtime pins and commands](REPLAY.md) and [technical preflight notes](SMOKE-SETUP.md). The release intentionally does not distribute GGUF weights, local binaries or raw machine-path logs.
+
+Independent technical replay re-tokenized 60 development input/continuation jobs and 92 test jobs using the pinned vocabulary runtime. It checked development 882 forced tokens and 48 EOS records, test 1,386 forced tokens and 72 EOS records. Arithmetic summaries matched within 1.43e−14 and 2.85e−14 respectively; 111 development and 270 test shared-prefix score comparisons were exact. This assures arithmetic/indexing against recorded native logits, not independent full-precision retraining or proof of native-vs-server parity.
